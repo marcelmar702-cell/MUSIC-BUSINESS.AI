@@ -1,0 +1,19 @@
+MUSIC BUSINESS AI — SITE DE VENTE
+
+CONTENU DU DOSSIER
+- index.html : page de vente responsive
+- assets/music-business-ai.jpg : image de couverture fournie et optimisée
+- assets/studio-illustration.svg : illustration originale de création musicale
+- assets/creative-business.svg : illustration originale évoquant l'activité créative
+
+PUBLICATION SUR GITHUB / NETLIFY
+1. Décompressez le ZIP.
+2. Placez index.html et le dossier assets à la racine du dépôt GitHub.
+3. Vérifiez que le chemin est bien : index.html et assets/ (pas un dossier imbriqué supplémentaire).
+4. Déclenchez le déploiement Netlify.
+
+CHARIOW
+Le widget Snap fourni par l'utilisateur est intégré une seule fois, dans la section d'achat. Le bouton et le parcours d'achat sont rendus par le script officiel Chariow chargé depuis js.chariowcdn.com.
+Testez le bouton sur le site publié. Vérifiez le parcours jusqu'à la commande sans effectuer de paiement réel.
+
+La page utilise les illustrations locales. Le widget Chariow nécessite une connexion Internet.
